@@ -4,7 +4,7 @@ A React-based Currency Converter application with real-time exchange rates.
 
 ## Project Preview
 
-![Currency Converter UI](currency-converter-ui.jpg)
+![Currency Converter UI](currency-Converter-ui.png)
 
 ## Overview
 
